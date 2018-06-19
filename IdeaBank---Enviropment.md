@@ -14,10 +14,10 @@
 
 ### IBE3 Не подтягиваются скрипты-монобехи.
 Когда создаём монобех и открываем его на редактирование в студии, то он кривой. Нет связи с внутренними сборками юнити. Приходится исключать и повторно включать его в проект.
-Примечание: в некоторых студиях не воспроизводится. Предположительно, нужно просто обновить студию.
+_Дополнение:_ в некоторых студиях не воспроизводится. Предположительно, нужно просто обновить студию.
 
 ### IBE4 Тесты не запускаются в райдере и в тимсити.
-Примечание:
+_Дополнение:_
 Чтобы работало в райдере, нужно выполнить
 `Start-Process "C:\Program Files (x86)\Microsoft Visual Studio\Installer\vs_installer.exe" -ArgumentList 'modify --installPath "C:\Program Files (x86)\Microsoft Visual Studio\2017\BuildTools" --quiet --add Microsoft.VisualStudio.Component.NuGet.BuildTools --add Microsoft.Net.Component.4.5.TargetingPack --norestart --force' -Wait -PassThru`
 [Решение https://developercommunity.visualstudio.com](https://developercommunity.visualstudio.com/content/problem/137779/the-getreferencenearesttargetframeworktask-task-wa.html)
