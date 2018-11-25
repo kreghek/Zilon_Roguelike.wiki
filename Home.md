@@ -7,7 +7,7 @@ sqlite
 
 Для тестов
 
-AppSettings.config
+`AppSettings.config`
 
 ```
 <?xml version="1.0" encoding="utf-8" ?>
