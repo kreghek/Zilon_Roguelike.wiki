@@ -5,6 +5,8 @@ sqlite
 * https://github.com/ErikEJ/SqlCeToolbox
 * http://www.sqlite.org/download.html
 
+----
+
 Для тестов
 
 Поместить в Debug/bin файл
