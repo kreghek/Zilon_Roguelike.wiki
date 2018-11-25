@@ -23,10 +23,11 @@ _Дополнение:_ в некоторых студиях не воспрои
 Нужно быть обновить студию. В инсталляторе выбрать средства для работы с Unity.
 
 ### IBE4 Тесты не запускаются в райдере и в тимсити.
+**Решено**
 _Дополнение:_
 Чтобы работало в райдере, нужно выполнить
 `Start-Process "C:\Program Files (x86)\Microsoft Visual Studio\Installer\vs_installer.exe" -ArgumentList 'modify --installPath "C:\Program Files (x86)\Microsoft Visual Studio\2017\BuildTools" --quiet --add Microsoft.VisualStudio.Component.NuGet.BuildTools --add Microsoft.Net.Component.4.5.TargetingPack --norestart --force' -Wait -PassThru`
 [Решение https://developercommunity.visualstudio.com](https://developercommunity.visualstudio.com/content/problem/137779/the-getreferencenearesttargetframeworktask-task-wa.html)
 Предположительно, это должно помочь с тимсити.
-_Дополнение:_
-Для студии нужно установить NUnit Runner и SpecFlow For VS.
+**Решение**
+Для студии нужно установить NUnit Runner и SpecFlow For VS. В тимсити юнит-тесты запускаются через раннер из коробки. Спецификации запускаются командной строкой через раннер, который есть в пакетах nuget (уже установлены для проекта со спецификациями).
