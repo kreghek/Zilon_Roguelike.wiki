@@ -17,3 +17,7 @@ sqlite
   <add key="SchemeCatalog" value="C:\PROJECTS\Zilon_roguelike\Zilon.Client\Assets\Resources\Schemes"/>
 </appSettings>
 ```
+
+
+----
+Чтобы из студии можно было генерировать тесты, нужно установить расширение студии Test Generator NUnit extension.
