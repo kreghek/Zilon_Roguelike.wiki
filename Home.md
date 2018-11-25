@@ -4,3 +4,11 @@ sqlite
 * https://devtribe.ru/p/unity/sqlite
 * https://github.com/ErikEJ/SqlCeToolbox
 * http://www.sqlite.org/download.html
+
+Для тестов
+```
+<?xml version="1.0" encoding="utf-8" ?>
+<appSettings>
+  <add key="SchemeCatalog" value="C:\PROJECTS\Zilon\Zilon.Client\Assets\Resources\Schemes"/>
+</appSettings>
+```
