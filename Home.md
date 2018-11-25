@@ -12,6 +12,6 @@ sqlite
 ```
 <?xml version="1.0" encoding="utf-8" ?>
 <appSettings>
-  <add key="SchemeCatalog" value="C:\PROJECTS\Zilon\Zilon.Client\Assets\Resources\Schemes"/>
+  <add key="SchemeCatalog" value="C:\PROJECTS\Zilon_roguelike\Zilon.Client\Assets\Resources\Schemes"/>
 </appSettings>
 ```
