@@ -6,6 +6,9 @@ sqlite
 * http://www.sqlite.org/download.html
 
 Для тестов
+
+AppSettings.config
+
 ```
 <?xml version="1.0" encoding="utf-8" ?>
 <appSettings>
