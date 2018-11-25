@@ -7,6 +7,8 @@ sqlite
 
 Для тестов
 
+Поместить в Debug/bin файл
+
 `AppSettings.config`
 
 ```
